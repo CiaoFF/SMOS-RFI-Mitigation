@@ -1,0 +1,16 @@
+# Data files are distributed separately (too large for GitHub; SMOS data © ESA)
+Data/*
+!Data/README.md
+
+# Generated results
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+.vscode/
